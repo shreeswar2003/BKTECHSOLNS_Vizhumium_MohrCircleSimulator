@@ -73,3 +73,153 @@ canvas{
     background:white;
 
 }
+
+#resultsPanel{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    border:1px solid #cccccc;
+
+    border-radius:8px;
+
+    background:white;
+
+}
+
+#resultsPanel table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+#resultsPanel td{
+
+    padding:10px;
+
+    border-bottom:1px solid #eeeeee;
+
+    font-size:17px;
+
+}
+
+#resultsPanel td:last-child{
+
+    font-weight:bold;
+
+    text-align:right;
+
+    color:#1d4ed8;
+
+}
+
+#transformationPanel{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    border:1px solid #cccccc;
+
+    border-radius:8px;
+
+    background:white;
+
+}
+
+#transformationPanel input[type="range"]{
+
+    width:300px;
+
+}
+
+#planeAngleDisplay{
+
+    font-weight:bold;
+
+    margin-left:20px;
+
+}
+
+#equationPanel{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    border:1px solid #cccccc;
+
+    border-radius:8px;
+
+    background:white;
+
+}
+
+#equationText{
+
+    font-family:Consolas, monospace;
+
+    font-size:16px;
+
+    white-space:pre-wrap;
+
+    line-height:1.8;
+
+}
+.app-header{
+
+    width:1200px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    display:grid;
+
+    grid-template-columns:150px 1fr 150px;
+
+    align-items:center;
+
+}
+.logo1{
+
+    width:110px;
+
+    height:auto;
+
+    justify-self:start;
+
+}
+.logo2{
+
+    width:250px;
+
+    height:auto;
+
+    justify-self:end;
+
+}
+.title-section{
+
+    text-align:center;
+
+}
+
+.title-section h1{
+
+    margin:0;
+
+    color:#1f2937;
+
+}
+
+.title-section p{
+
+    margin-top:6px;
+
+    color:#6b7280;
+
+}

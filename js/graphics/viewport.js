@@ -17,24 +17,37 @@ class Viewport {
 
     update(minX, maxX, minY, maxY) {
 
-        const usableWidth = this.width - 2 * this.margin;
-        const usableHeight = this.height - 2 * this.margin;
-
-        const scaleX = usableWidth / (maxX - minX);
-        const scaleY = usableHeight / (maxY - minY);
-
-        // Choose the smaller scale so everything fits
-        this.scale = Math.min(scaleX, scaleY);
-
-        // Center horizontally
-        const drawingWidth = (maxX - minX) * this.scale;
-        this.originX = (this.width - drawingWidth) / 2 - minX * this.scale;
-
-        // Center vertically
-        const drawingHeight = (maxY - minY) * this.scale;
-        this.originY = (this.height + drawingHeight) / 2 + minY * this.scale;
-
+    // Prevent zero width
+    if (minX === maxX) {
+        minX -= 10;
+        maxX += 10;
     }
+
+    // Prevent zero height
+    if (minY === maxY) {
+        minY -= 10;
+        maxY += 10;
+    }
+
+    const usableWidth = this.width - 2 * this.margin;
+    const usableHeight = this.height - 2 * this.margin;
+
+    const scaleX = usableWidth / (maxX - minX);
+    const scaleY = usableHeight / (maxY - minY);
+
+    this.scale = Math.min(scaleX, scaleY);
+
+    const centerX = (minX + maxX) / 2;
+    const leftMargin = 350;
+
+    this.originX =
+    this.width / 2 - centerX * this.scale;
+
+    const centerY = (minY + maxY) / 2;
+    this.originY =
+    this.height / 2 + centerY * this.scale;
+
+}
 
     toCanvasX(x) {
 
